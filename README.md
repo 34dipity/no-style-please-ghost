@@ -6,7 +6,7 @@ Each article links to its authors and tags, and the archive works without JavaSc
 
 ## Install the theme
 
-Download the versioned `no-style-please-ghost-*.zip` asset from [GitHub Releases](https://github.com/P4suta/no-style-please-ghost/releases/latest).
+Download the versioned `no-style-please-ghost-*.zip` asset from [GitHub Releases](https://github.com/34dipity/no-style-please-ghost/releases/latest).
 Under **Settings → Design & branding → Change theme**, upload the ZIP and activate **no-style-please-ghost**.
 The [setup guide](docs/setup.md) covers local preview and live editing.
 
