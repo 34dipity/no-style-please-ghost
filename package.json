@@ -1,7 +1,7 @@
 {
   "name": "no-style-please-ghost-dev",
   "private": true,
-  "packageManager": "bun@1.4.5",
+  "packageManager": "bun@1.5.0",
   "description": "Development and verification tools for the Ghost reading theme.",
   "license": "MIT",
   "scripts": {
@@ -22,18 +22,18 @@
     "verify": "bun run check && bun run typecheck && bun run test && bun run gscan"
   },
   "overrides": {
-    "readdir-glob": "4.0.0"
+    "readdir-glob": "4.0.1"
   },
   "devDependencies": {
-    "@axe-core/playwright": "4.14.0",
-    "@biomejs/biome": "2.6.8",
-    "@playwright/test": "1.65.1",
-    "@tryghost/portal": "2.72.38",
-    "@tryghost/sodo-search": "1.9.7",
-    "@types/node": "24.19.2",
-    "fast-xml-parser": "5.12.1",
-    "fflate": "0.8.3",
-    "gscan": "6.7.0",
+    "@axe-core/playwright": "4.14.1",
+    "@biomejs/biome": "2.6.12",
+    "@playwright/test": "1.66.1",
+    "@tryghost/portal": "2.72.71",
+    "@tryghost/sodo-search": "1.9.13",
+    "@types/node": "24.19.5",
+    "fast-xml-parser": "5.12.2",
+    "fflate": "0.8.4",
+    "gscan": "6.8.0",
     "handlebars": "4.7.10",
     "lightningcss-cli": "1.33.0",
     "typescript": "6.0.3",
